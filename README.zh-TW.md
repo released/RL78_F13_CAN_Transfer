@@ -108,3 +108,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 - 診斷 UART0 使用 115200、8-N-1。Terminal TX 接 Device UART0 RX，兩端共地。
 - 傳送 `z` 或 `Z`，由前景迴圈要求一般 MCU reset。
 - App 重啟沿用既有 Boot／App 驗證流程。Tool Enter Boot 仍為獨立的更新模式操作。
+
+## 角色與啟動流程
+
+- 角色：Transfer。
+- [F13／CAN Boot／App 流程與平台差異](https://released.github.io/slide_boot_loader_for_RL78/architecture.html#boot-flow-f13-can)。
+- Transfer 使用自己的 programmer HEX，不進入 Flash 更新路徑。
+- Boot 與 App 維持配對的映像及 IRQ 契約。

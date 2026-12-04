@@ -150,3 +150,10 @@ Retain the `custom_func.c` callbacks and the selected startup adapter after code
 - Diagnostic UART0 uses115200,8-N-1. Terminal TX connects to device UART0 RX with a common ground.
 - Sending `z` or `Z` requests a normal MCU reset from the foreground loop.
 - App restart follows the existing Boot/App validation flow. Tool Enter Boot remains the separate update-mode operation.
+
+## Role and startup flow
+
+- Role: Transfer.
+- [F13 / CAN Boot/App flow and platform differences](https://released.github.io/slide_boot_loader_for_RL78/architecture.html#boot-flow-f13-can).
+- Transfer uses its own programmer HEX and has no Flash-update path.
+- Boot and App must retain matching image and IRQ contracts.
