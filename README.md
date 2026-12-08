@@ -116,14 +116,10 @@ Code Generator or Smart Configurator, then rebuild to validate the image and vec
 
 ## Project layout and standalone build
 
-This project includes its own source files, configuration headers and build tools.
-A sibling Boot, App or Transfer checkout is not required to compile it.
-Keep the project directory name aligned with its `.mtpj` filename; remove a ZIP download suffix when necessary.
-Build with CS+ Rebuild, or run the local PowerShell entry:
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
-```
+- This project includes its own source files, configuration headers and build tools.
+- A sibling Boot, App or Transfer checkout is not required to compile it.
+- Keep the project directory name aligned with its `.mtpj` filename; remove a ZIP download suffix when necessary.
+- Open the project in CS+, select `DefaultBuild`, then **Build / Rebuild**. Existing project hooks run automatically.
 
 | Location | Responsibility |
 | --- | --- |
